@@ -1,0 +1,5 @@
+shiny>=1.4.0
+matplotlib
+numpy
+databricks-sdk
+databricks-sql-connector
