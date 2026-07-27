@@ -20,4 +20,12 @@ b = torch.tensor(3)
 result = a + b
 print(result)
 
-print(result.type())  # returns the type of the tensor 
+# You can also create multi-dimensional tensors (e.g., matrices)
+# This is useful for handling batches of data or images.
+matrix_a = torch.tensor([[1.0, 2.0], [3.0, 4.0]])
+matrix_b = torch.tensor([[5.0, 6.0], [7.0, 8.0]])
+
+result_matrix = matrix_a + matrix_b
+print(result_matrix)
+print(result_matrix.shape)  # Returns the dimensions of the tensor (e.g., torch.Size([2, 2])) 
+

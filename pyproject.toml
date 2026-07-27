@@ -3,9 +3,13 @@ name = "pytorch-learning"
 version = "0.1.0"
 requires-python = ">= 3.14.4"
 dependencies = [
+    "ipywidgets>=8.1.8",
+    "kagglehub>=1.0.2",
     "matplotlib>=3.11.0",
     "pandas>=3.0.3",
     "polars>=1.42.0",
+    "shiny>=1.6.3",
+    "tabfm[pytorch]>=1.0.0",
     "torch>=2.12.1",
     "torchvision>=0.27.1",
     "triton-windows>=3.7.1.post27",
